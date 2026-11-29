@@ -2,6 +2,8 @@
 
 End-to-end unconstrained demand forecasting, anomaly auditing, stockout recovery, and interactive planning control tower for **Celeris Automobili Industrial** (MKS AI/ML Hackathon — Phase 2).
 
+DashBoard link - https://mks-demand-intelligence.streamlit.app/
+
 ---
 
 ## 1. Business Problem & Scope
