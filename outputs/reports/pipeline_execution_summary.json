@@ -1,0 +1,27 @@
+{
+  "stage": "validate",
+  "timings_sec": {
+    "9_validate_submission": 0.03
+  },
+  "submission_validation": {
+    "valid": true,
+    "errors": [],
+    "columns_exact": true,
+    "row_count": 58219,
+    "expected_row_count": 58219,
+    "row_count_match": true,
+    "order_match": true,
+    "null_count": 0,
+    "duplicate_keys": 0,
+    "non_negative": true,
+    "all_integers": true,
+    "horizon_months": 19,
+    "horizon_valid": true,
+    "pre_launch_violations": 0,
+    "post_eol_violations": 0,
+    "forecast_min": 0,
+    "forecast_max": 599,
+    "forecast_sum": 2856534
+  },
+  "total_elapsed_sec": 0.07
+}

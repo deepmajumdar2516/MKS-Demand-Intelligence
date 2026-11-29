@@ -1,0 +1,392 @@
+Record_ID,Date,SKU_ID,Customer_Name,Sales_Channel,Units_Sold,Issue,Region,Unit_Price_USD
+CEL-0078202,2019-10,ELA-020,Crestline Manufacturing,Direct OEM,34,Ambiguous missing Region,,
+CEL-0134595,2020-02,HYD-074,Meridian Assembly,Direct OEM,0,Ambiguous missing Region,,
+CEL-0191018,2021-12,PTC-031,Solaris Automotive,Export,36,Ambiguous missing Region,,
+CEL-0224038,2023-03,THM-028,Nexon Motor Group,Direct OEM,38,Ambiguous missing Region,,
+CEL-0011941,2023-08,BSS-028,Quantum Drive Systems,Aftermarket,225,Ambiguous missing Region,,
+CEL-0203027,2023-10,PTC-060,Meridian Assembly,Aftermarket,42,Ambiguous missing Region,,
+CEL-0096888,2024-03,ELA-070,Orion Driveline,Direct OEM,38,Ambiguous missing Region,,
+CEL-0096976,2024-03,ELA-070,Solaris Automotive,Tier-1 Distributor,84,Ambiguous missing Region,,
+CEL-0047900,2025-10,CSS-032,Quantum Drive Systems,Tier-1 Distributor,40,Ambiguous missing Region,,
+CEL-0117269,2023-03,HYD-030,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1117.37
+CEL-0003595,2023-03,BSS-007,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0108024,2023-03,HYD-009,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1514.32
+CEL-0223792,2023-03,THM-027,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,529.84
+CEL-0174319,2023-03,PMP-081,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,849.66
+CEL-0218232,2023-03,THM-014,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,615.09
+CEL-0187473,2023-03,PTC-020,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0149224,2023-03,PMP-016,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,655.84
+CEL-0051178,2023-03,CSS-042,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,683.2
+CEL-0160961,2023-03,PMP-048,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,967.0
+CEL-0042263,2023-03,CSS-017,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,704.02
+CEL-0000427,2023-03,BSS-001,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,715.82
+CEL-0099367,2023-03,ELA-078,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,2214.08
+CEL-0134292,2023-03,HYD-073,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,675.82
+CEL-0036843,2023-03,CSS-004,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,964.56
+CEL-0045939,2023-03,CSS-027,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,373.28
+CEL-0226620,2023-03,THM-034,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0047449,2023-03,CSS-031,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,615.57
+CEL-0059466,2023-03,CSS-062,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,527.18
+CEL-0014717,2023-03,BSS-035,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,812.49
+CEL-0039403,2023-03,CSS-009,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,957.58
+CEL-0062577,2023-03,CSS-069,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,413.67
+CEL-0168319,2023-03,PMP-065,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,590.64
+CEL-0122768,2023-03,HYD-043,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,474.59
+CEL-0236562,2023-03,THM-056,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1023.98
+CEL-0054770,2023-03,CSS-049,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,267.9
+CEL-0219182,2023-03,THM-017,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,544.99
+CEL-0136252,2023-03,HYD-077,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,640.63
+CEL-0206188,2023-03,PTC-068,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1560.77
+CEL-0075563,2023-03,ELA-011,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1479.92
+CEL-0063223,2023-03,CSS-071,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0123730,2023-03,HYD-046,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1497.72
+CEL-0147770,2023-03,PMP-013,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1104.19
+CEL-0109608,2023-03,HYD-012,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,857.66
+CEL-0219647,2023-03,THM-018,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,542.58
+CEL-0176279,2023-03,PMP-085,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,561.18
+CEL-0179553,2023-03,PTC-005,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,2089.43
+CEL-0023347,2023-03,BSS-057,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0014095,2023-03,BSS-033,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,419.28
+CEL-0182193,2023-03,PTC-010,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1939.71
+CEL-0181137,2023-03,PTC-008,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,937.91
+CEL-0118340,2023-03,HYD-033,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0022038,2023-03,BSS-054,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,241.91
+CEL-0152936,2023-03,PMP-028,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1358.15
+CEL-0027686,2023-03,BSS-069,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,447.31
+CEL-0035259,2023-03,CSS-001,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,260.98
+CEL-0217144,2023-03,THM-008,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1070.0
+CEL-0086845,2023-03,ELA-042,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1855.43
+CEL-0190178,2023-03,PTC-027,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0079791,2023-03,ELA-024,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1620.61
+CEL-0033017,2023-03,BSS-081,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,280.37
+CEL-0207012,2023-03,PTC-071,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1321.51
+CEL-0085225,2023-03,ELA-038,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0033545,2023-03,BSS-082,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,370.29
+CEL-0026320,2023-03,BSS-065,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0120598,2023-03,HYD-039,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1329.66
+CEL-0207150,2023-03,PTC-072,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1296.45
+CEL-0192976,2023-03,PTC-035,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,432.13
+CEL-0220552,2023-03,THM-020,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,936.51
+CEL-0061180,2023-03,CSS-065,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,482.48
+CEL-0224942,2023-03,THM-030,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1269.93
+CEL-0062963,2023-03,CSS-070,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,507.02
+CEL-0125572,2023-03,HYD-051,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1173.44
+CEL-0159037,2023-03,PMP-044,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,907.23
+CEL-0045305,2023-03,CSS-025,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,263.2
+CEL-0172981,2023-03,PMP-078,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,933.42
+CEL-0032525,2023-03,BSS-080,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,753.25
+CEL-0009905,2023-03,BSS-023,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,569.01
+CEL-0243269,2023-03,THM-075,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,663.83
+CEL-0074507,2023-03,ELA-009,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,897.97
+CEL-0042451,2023-03,CSS-018,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0197688,2023-03,PTC-047,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,829.08
+CEL-0016233,2023-03,BSS-039,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,892.23
+CEL-0172113,2023-03,PMP-076,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,575.63
+CEL-0013379,2023-03,BSS-032,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,217.85
+CEL-0211403,2023-03,PTC-083,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,678.18
+CEL-0214504,2023-03,THM-003,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,894.68
+CEL-0094826,2023-03,ELA-064,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,2259.51
+CEL-0140310,2023-03,HYD-087,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,874.63
+CEL-0215032,2023-03,THM-004,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0138611,2023-03,HYD-082,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,624.16
+CEL-0183777,2023-03,PTC-013,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,872.65
+CEL-0178497,2023-03,PTC-003,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,764.02
+CEL-0205320,2023-03,PTC-066,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1260.02
+CEL-0112248,2023-03,HYD-017,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,830.63
+CEL-0227712,2023-03,THM-036,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,632.12
+CEL-0161207,2023-03,PMP-049,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,374.2
+CEL-0038427,2023-03,CSS-007,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0132638,2023-03,HYD-068,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,721.03
+CEL-0061556,2023-03,CSS-066,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0091267,2023-03,ELA-054,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1705.31
+CEL-0029697,2023-03,BSS-074,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,512.29
+CEL-0201870,2023-03,PTC-058,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1145.06
+CEL-0102180,2023-03,ELA-085,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0155878,2023-03,PMP-036,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,667.13
+CEL-0184833,2023-03,PTC-015,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1656.32
+CEL-0238975,2023-03,THM-064,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0021263,2023-03,BSS-052,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,626.82
+CEL-0131215,2023-03,HYD-064,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0012856,2023-03,BSS-031,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,711.74
+CEL-0199946,2023-03,PTC-053,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,974.86
+CEL-0148696,2023-03,PMP-015,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,369.67
+CEL-0064754,2023-03,CSS-075,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0040097,2023-03,CSS-012,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,604.15
+CEL-0226432,2023-03,THM-033,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,750.0
+CEL-0123578,2023-03,HYD-045,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1010.41
+CEL-0156752,2023-03,PMP-039,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1089.36
+CEL-0245135,2023-03,THM-079,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,647.41
+CEL-0183249,2023-03,PTC-012,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,660.57
+CEL-0174811,2023-03,PMP-082,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1021.6
+CEL-0243059,2023-03,THM-074,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,638.47
+CEL-0095488,2023-03,ELA-066,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0169187,2023-03,PMP-067,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,653.49
+CEL-0093860,2023-03,ELA-060,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,2127.93
+CEL-0093296,2023-03,ELA-059,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1783.54
+CEL-0001483,2023-03,BSS-003,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,203.91
+CEL-0101500,2023-03,ELA-084,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1166.13
+CEL-0040631,2023-03,CSS-013,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,647.79
+CEL-0003067,2023-03,BSS-006,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,749.82
+CEL-0062366,2023-03,CSS-068,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,824.83
+CEL-0012312,2023-03,BSS-029,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,394.11
+CEL-0056072,2023-03,CSS-052,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,522.89
+CEL-0097525,2023-03,ELA-072,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1745.88
+CEL-0028677,2023-03,BSS-072,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,218.16
+CEL-0124258,2023-03,HYD-047,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,434.37
+CEL-0170349,2023-03,PMP-070,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,892.96
+CEL-0062367,2023-04,CSS-068,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,824.83
+CEL-0097526,2023-04,ELA-072,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1745.88
+CEL-0093297,2023-04,ELA-059,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1783.54
+CEL-0047450,2023-04,CSS-031,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0174812,2023-04,PMP-082,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1021.6
+CEL-0009906,2023-04,BSS-023,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,569.01
+CEL-0059467,2023-04,CSS-062,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,527.18
+CEL-0125573,2023-04,HYD-051,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1173.44
+CEL-0042264,2023-04,CSS-017,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,704.02
+CEL-0243060,2023-04,THM-074,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,638.47
+CEL-0085226,2023-04,ELA-038,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1244.24
+CEL-0218233,2023-04,THM-014,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,615.09
+CEL-0224943,2023-04,THM-030,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1269.93
+CEL-0184834,2023-04,PTC-015,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1656.32
+CEL-0079792,2023-04,ELA-024,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1620.61
+CEL-0012857,2023-04,BSS-031,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,711.74
+CEL-0101501,2023-04,ELA-084,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1166.13
+CEL-0182194,2023-04,PTC-010,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1939.71
+CEL-0036844,2023-04,CSS-004,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0027687,2023-04,BSS-069,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,447.31
+CEL-0123731,2023-04,HYD-046,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1497.72
+CEL-0035260,2023-04,CSS-001,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,260.98
+CEL-0120599,2023-04,HYD-039,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1329.66
+CEL-0181138,2023-04,PTC-008,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,937.91
+CEL-0014096,2023-04,BSS-033,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,419.28
+CEL-0176280,2023-04,PMP-085,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,561.18
+CEL-0226621,2023-04,THM-034,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1311.38
+CEL-0064755,2023-04,CSS-075,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0086846,2023-04,ELA-042,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1855.43
+CEL-0197689,2023-04,PTC-047,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,829.08
+CEL-0155879,2023-04,PMP-036,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,667.13
+CEL-0016234,2023-04,BSS-039,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,892.23
+CEL-0219183,2023-04,THM-017,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,544.99
+CEL-0148697,2023-04,PMP-015,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,369.67
+CEL-0124259,2023-04,HYD-047,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,434.37
+CEL-0227713,2023-04,THM-036,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,632.12
+CEL-0112249,2023-04,HYD-017,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,830.63
+CEL-0122769,2023-04,HYD-043,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,474.59
+CEL-0108025,2023-04,HYD-009,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1514.32
+CEL-0170350,2023-04,PMP-070,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,892.96
+CEL-0033546,2023-04,BSS-082,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,370.29
+CEL-0187474,2023-04,PTC-020,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1711.42
+CEL-0051179,2023-04,CSS-042,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,683.2
+CEL-0061557,2023-04,CSS-066,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,466.42
+CEL-0207151,2023-04,PTC-072,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1296.45
+CEL-0095489,2023-04,ELA-066,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1368.69
+CEL-0038428,2023-04,CSS-007,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,392.93
+CEL-0021264,2023-04,BSS-052,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,626.82
+CEL-0132639,2023-04,HYD-068,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0061181,2023-04,CSS-065,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,482.48
+CEL-0075564,2023-04,ELA-011,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1479.92
+CEL-0032526,2023-04,BSS-080,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,753.25
+CEL-0040098,2023-04,CSS-012,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,604.15
+CEL-0223793,2023-04,THM-027,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,529.84
+CEL-0074508,2023-04,ELA-009,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,897.97
+CEL-0000428,2023-04,BSS-001,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,715.82
+CEL-0183250,2023-04,PTC-012,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,660.57
+CEL-0003068,2023-04,BSS-006,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0012313,2023-04,BSS-029,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0117270,2023-04,HYD-030,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1117.37
+CEL-0226433,2023-04,THM-033,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,750.0
+CEL-0029698,2023-04,BSS-074,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,512.29
+CEL-0131216,2023-04,HYD-064,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0051943,2023-04,CSS-043,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0039404,2023-04,CSS-009,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0134293,2023-04,HYD-073,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,675.82
+CEL-0178498,2023-04,PTC-003,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,764.02
+CEL-0138612,2023-04,HYD-082,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,624.16
+CEL-0001484,2023-04,BSS-003,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0118341,2023-04,HYD-033,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,807.42
+CEL-0102181,2023-04,ELA-085,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1366.83
+CEL-0136253,2023-04,HYD-077,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,640.63
+CEL-0033018,2023-04,BSS-081,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,280.37
+CEL-0123579,2023-04,HYD-045,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1010.41
+CEL-0169188,2023-04,PMP-067,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,653.49
+CEL-0094827,2023-04,ELA-064,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,2259.51
+CEL-0190179,2023-04,PTC-027,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1768.91
+CEL-0042452,2023-04,CSS-018,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,445.98
+CEL-0179554,2023-04,PTC-005,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,2089.43
+CEL-0214505,2023-04,THM-003,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,894.68
+CEL-0022039,2023-04,BSS-054,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,241.91
+CEL-0168320,2023-04,PMP-065,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,590.64
+CEL-0091268,2023-04,ELA-054,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1705.31
+CEL-0045306,2023-04,CSS-025,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,263.2
+CEL-0172982,2023-04,PMP-078,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,933.42
+CEL-0236563,2023-04,THM-056,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1023.98
+CEL-0156753,2023-04,PMP-039,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1089.36
+CEL-0183778,2023-04,PTC-013,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,872.65
+CEL-0026321,2023-04,BSS-065,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,406.71
+CEL-0149225,2023-04,PMP-016,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,655.84
+CEL-0054771,2023-04,CSS-049,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,267.9
+CEL-0152937,2023-04,PMP-028,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1358.15
+CEL-0045940,2023-04,CSS-027,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,373.28
+CEL-0014718,2023-04,BSS-035,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,812.49
+CEL-0201871,2023-04,PTC-058,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1145.06
+CEL-0192977,2023-04,PTC-035,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,432.13
+CEL-0028678,2023-04,BSS-072,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,218.16
+CEL-0207013,2023-04,PTC-071,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1321.51
+CEL-0220553,2023-04,THM-020,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,936.51
+CEL-0109609,2023-04,HYD-012,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0165526,2023-04,PMP-059,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,434.9
+CEL-0062964,2023-04,CSS-070,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0205321,2023-04,PTC-066,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1260.02
+CEL-0153080,2023-04,PMP-029,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0199947,2023-04,PTC-053,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,974.86
+CEL-0013380,2023-04,BSS-032,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0160962,2023-04,PMP-048,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,967.0
+CEL-0159038,2023-04,PMP-044,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,907.23
+CEL-0211404,2023-04,PTC-083,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,678.18
+CEL-0217145,2023-04,THM-008,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1070.0
+CEL-0099368,2023-04,ELA-078,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,2214.08
+CEL-0003596,2023-04,BSS-007,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,149.97
+CEL-0206189,2023-04,PTC-068,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1560.77
+CEL-0172114,2023-04,PMP-076,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,575.63
+CEL-0238976,2023-04,THM-064,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1239.16
+CEL-0093861,2023-04,ELA-060,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,2127.93
+CEL-0243270,2023-04,THM-075,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,663.83
+CEL-0063224,2023-04,CSS-071,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,593.56
+CEL-0215033,2023-04,THM-004,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1532.17
+CEL-0140311,2023-04,HYD-087,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0056073,2023-04,CSS-052,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,522.89
+CEL-0023348,2023-04,BSS-057,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0174320,2023-04,PMP-081,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0245136,2023-04,THM-079,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,647.41
+CEL-0062578,2023-04,CSS-069,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,413.67
+CEL-0040632,2023-04,CSS-013,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,647.79
+CEL-0147771,2023-04,PMP-013,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1104.19
+CEL-0219648,2023-04,THM-018,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,542.58
+CEL-0168321,2023-05,PMP-065,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,590.64
+CEL-0165527,2023-05,PMP-059,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,434.9
+CEL-0109610,2023-05,HYD-012,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,857.66
+CEL-0056074,2023-05,CSS-052,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,522.89
+CEL-0022040,2023-05,BSS-054,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,241.91
+CEL-0149226,2023-05,PMP-016,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,655.84
+CEL-0179555,2023-05,PTC-005,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,2089.43
+CEL-0122770,2023-05,HYD-043,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,474.59
+CEL-0027688,2023-05,BSS-069,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,447.31
+CEL-0243271,2023-05,THM-075,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,663.83
+CEL-0033019,2023-05,BSS-081,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,280.37
+CEL-0023349,2023-05,BSS-057,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,619.03
+CEL-0014097,2023-05,BSS-033,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,419.28
+CEL-0226434,2023-05,THM-033,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,750.0
+CEL-0160963,2023-05,PMP-048,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,967.0
+CEL-0243061,2023-05,THM-074,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,638.47
+CEL-0097527,2023-05,ELA-072,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1745.88
+CEL-0138613,2023-05,HYD-082,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,624.16
+CEL-0226622,2023-05,THM-034,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0093862,2023-05,ELA-060,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,2127.93
+CEL-0094828,2023-05,ELA-064,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,2259.51
+CEL-0218234,2023-05,THM-014,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,615.09
+CEL-0033547,2023-05,BSS-082,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,370.29
+CEL-0040633,2023-05,CSS-013,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,647.79
+CEL-0012314,2023-05,BSS-029,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,394.11
+CEL-0075565,2023-05,ELA-011,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1479.92
+CEL-0131217,2023-05,HYD-064,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1191.47
+CEL-0219649,2023-05,THM-018,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,542.58
+CEL-0045307,2023-05,CSS-025,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,263.2
+CEL-0217146,2023-05,THM-008,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1070.0
+CEL-0045941,2023-05,CSS-027,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,373.28
+CEL-0207152,2023-05,PTC-072,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1296.45
+CEL-0032527,2023-05,BSS-080,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,753.25
+CEL-0136254,2023-05,HYD-077,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,640.63
+CEL-0183251,2023-05,PTC-012,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,660.57
+CEL-0016235,2023-05,BSS-039,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,892.23
+CEL-0120600,2023-05,HYD-039,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1329.66
+CEL-0197690,2023-05,PTC-047,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,829.08
+CEL-0174813,2023-05,PMP-082,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1021.6
+CEL-0214506,2023-05,THM-003,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,894.68
+CEL-0118342,2023-05,HYD-033,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,807.42
+CEL-0061558,2023-05,CSS-066,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0199948,2023-05,PTC-053,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,974.86
+CEL-0174321,2023-05,PMP-081,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,849.66
+CEL-0013381,2023-05,BSS-032,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,217.85
+CEL-0038429,2023-05,CSS-007,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0181139,2023-05,PTC-008,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,937.91
+CEL-0009907,2023-05,BSS-023,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,569.01
+CEL-0021265,2023-05,BSS-052,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,626.82
+CEL-0244787,2023-05,THM-078,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,524.77
+CEL-0172115,2023-05,PMP-076,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,575.63
+CEL-0099369,2023-05,ELA-078,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,2214.08
+CEL-0093298,2023-05,ELA-059,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1783.54
+CEL-0125574,2023-05,HYD-051,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1173.44
+CEL-0102182,2023-05,ELA-085,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1366.83
+CEL-0176281,2023-05,PMP-085,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,561.18
+CEL-0062368,2023-05,CSS-068,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0178499,2023-05,PTC-003,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,764.02
+CEL-0035261,2023-05,CSS-001,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,260.98
+CEL-0219184,2023-05,THM-017,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,544.99
+CEL-0205322,2023-05,PTC-066,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1260.02
+CEL-0064756,2023-05,CSS-075,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,483.69
+CEL-0028679,2023-05,BSS-072,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,218.16
+CEL-0201872,2023-05,PTC-058,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1145.06
+CEL-0108026,2023-05,HYD-009,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1514.32
+CEL-0224944,2023-05,THM-030,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1269.93
+CEL-0207014,2023-05,PTC-071,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1321.51
+CEL-0245137,2023-05,THM-079,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,647.41
+CEL-0192978,2023-05,PTC-035,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,432.13
+CEL-0182195,2023-05,PTC-010,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1939.71
+CEL-0086847,2023-05,ELA-042,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1855.43
+CEL-0117271,2023-05,HYD-030,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1117.37
+CEL-0029699,2023-05,BSS-074,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,512.29
+CEL-0012858,2023-05,BSS-031,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,711.74
+CEL-0223794,2023-05,THM-027,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,529.84
+CEL-0156754,2023-05,PMP-039,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1089.36
+CEL-0074509,2023-05,ELA-009,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,897.97
+CEL-0054772,2023-05,CSS-049,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,267.9
+CEL-0062579,2023-05,CSS-069,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,413.67
+CEL-0079793,2023-05,ELA-024,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1620.61
+CEL-0061182,2023-05,CSS-065,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,482.48
+CEL-0227714,2023-05,THM-036,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,632.12
+CEL-0063225,2023-05,CSS-071,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0001485,2023-05,BSS-003,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,203.91
+CEL-0187475,2023-05,PTC-020,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1711.42
+CEL-0183779,2023-05,PTC-013,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,872.65
+CEL-0206190,2023-05,PTC-068,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1560.77
+CEL-0161209,2023-05,PMP-049,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,374.2
+CEL-0101502,2023-05,ELA-084,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1166.13
+CEL-0215034,2023-05,THM-004,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0190180,2023-05,PTC-027,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1768.91
+CEL-0059468,2023-05,CSS-062,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,527.18
+CEL-0026322,2023-05,BSS-065,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0051180,2023-05,CSS-042,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,683.2
+CEL-0040099,2023-05,CSS-012,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,604.15
+CEL-0042265,2023-05,CSS-017,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,704.02
+CEL-0000429,2023-05,BSS-001,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,715.82
+CEL-0003069,2023-05,BSS-006,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,749.82
+CEL-0159039,2023-05,PMP-044,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,907.23
+CEL-0042453,2023-05,CSS-018,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,445.98
+CEL-0085227,2023-05,ELA-038,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0170351,2023-05,PMP-070,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,892.96
+CEL-0169189,2023-05,PMP-067,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,653.49
+CEL-0184835,2023-05,PTC-015,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0148698,2023-05,PMP-015,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,369.67
+CEL-0091269,2023-05,ELA-054,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1705.31
+CEL-0155880,2023-05,PMP-036,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,667.13
+CEL-0014719,2023-05,BSS-035,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,812.49
+CEL-0047451,2023-05,CSS-031,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0147772,2023-05,PMP-013,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1104.19
+CEL-0220554,2023-05,THM-020,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,936.51
+CEL-0112250,2023-05,HYD-017,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,830.63
+CEL-0238977,2023-05,THM-064,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0039405,2023-05,CSS-009,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,957.58
+CEL-0095490,2023-05,ELA-066,Vantara Auto,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0172983,2023-05,PMP-078,Nexon Motor Group,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,933.42
+CEL-0062965,2023-05,CSS-070,Apex Tier One,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,507.02
+CEL-0124260,2023-05,HYD-047,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,434.37
+CEL-0132640,2023-05,HYD-068,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0140312,2023-05,HYD-087,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,874.63
+CEL-0134294,2023-05,HYD-073,Quantum Drive Systems,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,675.82
+CEL-0152938,2023-05,PMP-028,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0123580,2023-05,HYD-045,Orion Driveline,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1010.41
+CEL-0003597,2023-05,BSS-007,Solaris Automotive,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,0.0
+CEL-0123732,2023-05,HYD-046,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1497.72
+CEL-0036845,2023-05,CSS-004,Meridian Assembly,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,964.56
+CEL-0236564,2023-05,THM-056,Helios Auto Parts,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,1023.98
+CEL-0211405,2023-05,PTC-083,Crestline Manufacturing,,,Missing Units_Sold and Revenue_USD (EV-033 LatAm ERP migration),Latin America,678.18

@@ -1,0 +1,27 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment, Secrets & Logs
+.env
+.env.*
+.streamlit/secrets.toml
+*.log
+*.tmp
+*.bak
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Oversized / Generated Submission Artifacts (>100MB GitHub limit or archive)
+outputs/reports/backtest_predictions_all.csv
+MKS_Demand_Intelligence_Hackathon_Submission.zip

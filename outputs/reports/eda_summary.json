@@ -1,0 +1,34 @@
+{
+  "total_observed_rows": 244202,
+  "total_shipped_units": 11723514.0,
+  "total_unconstrained_units": 11825554.0,
+  "stockout_uplift_units": 102040.0,
+  "zero_demand_row_pct": 14.74,
+  "intermittency_distribution": {
+    "Smooth": 2201,
+    "Intermittent": 741,
+    "Erratic": 99,
+    "Lumpy": 42
+  },
+  "customer_switches_detected": 23,
+  "channel_mix": [
+    {
+      "Sales_Channel": "Direct OEM",
+      "Unconstrained_Demand": 5053061.0
+    },
+    {
+      "Sales_Channel": "Tier-1 Distributor",
+      "Unconstrained_Demand": 3793432.0
+    },
+    {
+      "Sales_Channel": "Aftermarket",
+      "Unconstrained_Demand": 1849501.0
+    },
+    {
+      "Sales_Channel": "Export",
+      "Unconstrained_Demand": 1129560.0
+    }
+  ],
+  "macro_sign_consistent_pairs": 29,
+  "macro_total_pairs": 56
+}

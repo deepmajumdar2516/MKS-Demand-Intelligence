@@ -1,0 +1,14 @@
+metric,before,after,dataset
+train_total_rows,248248,244566,train
+train_duplicate_record_ids,3682,0,train
+train_year_month_mismatches,246,0,train
+train_sku_id_format_variants,3683,0,train
+train_region_label_variants,5912,0,train
+train_unresolved_missing_region,952,9,train
+train_missing_units_sold,3362,382,train
+train_negative_units_sold,497,0,train
+train_revenue_mismatches_gt_0_05,1703,312,train
+macro_duplicate_dates,1,0,macro_indicators
+macro_missing_cells,5,0,macro_indicators
+sku_master_bu_contradictions,1,0,sku_master
+test_total_rows,58219,58219,test

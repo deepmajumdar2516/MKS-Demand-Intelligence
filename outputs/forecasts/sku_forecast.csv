@@ -1,0 +1,596 @@
+SKU_ID,Product_Family,Powertrain_Application,Lifecycle_Status,Total_19M_Forecast,P10_19M_Forecast,P90_19M_Forecast,Total_19M_Revenue_USD
+PMP-009,Precision Machined Parts,Universal,Active,21092,14943,25392,4959532.600000001
+CSS-006,Chassis & Structural,Universal,Active,20164,14622,24527,5733351.3999999985
+PTC-021,Powertrain Components,ICE,Active,19692,14033,24535,9703360.23
+ELA-008,Electrical Assemblies,Universal,Active,15392,10824,18739,9716439.629999999
+BSS-003,Brake & Safety Systems,Universal,Active,14671,10706,18270,3506075.44
+BSS-008,Brake & Safety Systems,Universal,Active,14249,9679,17874,3722404.96
+PMP-015,Precision Machined Parts,Universal,Active,13649,9474,17259,5951834.67
+PTC-006,Powertrain Components,Universal,Active,12836,9319,16050,5544949.76
+ELA-003,Electrical Assemblies,Universal,Active,12089,8454,15408,8076234.87
+BSS-007,Brake & Safety Systems,Universal,Active,11581,8368,14813,2099255.5900000003
+BSS-069,Brake & Safety Systems,EV,Active,11332,7564,13687,6008722.120000001
+PMP-004,Precision Machined Parts,Universal,Active,11315,8111,14599,2724577.99
+PTC-011,Powertrain Components,Universal,Active,11239,8094,14495,4981126.28
+HYD-015,Hydraulic Systems,Universal,Active,11080,7643,14067,4730437.120000001
+BSS-083,Brake & Safety Systems,Universal,Active,10835,7869,13743,6775272.849999999
+CSS-001,Chassis & Structural,Universal,Active,10806,7738,14190,3383110.5800000005
+BSS-031,Brake & Safety Systems,Universal,Active,10551,7437,13693,8870580.96
+THM-006,Thermal Management,ICE,Active,10486,7791,13771,4872174.540000001
+PMP-005,Precision Machined Parts,Universal,Active,10222,6496,12963,4408377.65
+THM-008,Thermal Management,Universal,Active,10190,6682,12854,13018701.740000002
+THM-005,Thermal Management,Universal,Active,9675,6975,12694,3785953.29
+PTC-022,Powertrain Components,Universal,Active,9503,6706,12600,5777755.67
+BSS-004,Brake & Safety Systems,Universal,Active,9491,6617,12496,4933480.760000001
+CSS-007,Chassis & Structural,Universal,Active,9234,6445,12193,4273285.29
+THM-064,Thermal Management,EV,Active,9138,6055,11535,13374303.9
+BSS-058,Brake & Safety Systems,Universal,Active,9065,6143,11878,6295830.51
+HYD-010,Hydraulic Systems,Universal,Active,8967,6329,11797,4050573.78
+THM-010,Thermal Management,EV,Active,8880,5901,11743,7393764.97
+THM-026,Thermal Management,Universal,Active,8851,6408,11554,9457729.380000003
+BSS-084,Brake & Safety Systems,Universal,Active,8770,5649,11610,7045107.0200000005
+THM-061,Thermal Management,EV,Active,8754,5865,11381,20314956.069999997
+CSS-070,Chassis & Structural,EV,Active,8748,5878,11452,5313995.880000001
+BSS-062,Brake & Safety Systems,Universal,Active,8666,6212,11191,5820288.829999999
+CSS-033,Chassis & Structural,Universal,Active,8630,5949,11381,4955500.49
+THM-049,Thermal Management,Universal,Active,8528,5878,11361,5874801.190000001
+BSS-059,Brake & Safety Systems,Universal,Active,8525,5900,11358,2223827.7800000003
+THM-059,Thermal Management,EV,Active,8433,5502,11017,8075856.34
+THM-074,Thermal Management,Universal,Active,8306,5765,11178,6277455.540000001
+PTC-017,Powertrain Components,ICE,Active,8212,5790,11129,5054051.639999999
+BSS-061,Brake & Safety Systems,Universal,Active,8209,5629,10723,4932324.99
+PMP-072,Precision Machined Parts,EV,Active,8101,5316,10679,9812594.91
+PMP-012,Precision Machined Parts,Universal,Active,8015,5445,10589,6267213.93
+CSS-072,Chassis & Structural,EV,Active,7982,5320,10337,5654657.600000001
+PMP-031,Precision Machined Parts,Universal,Active,7946,5332,10648,8448016.4
+ELA-013,Electrical Assemblies,EV,Active,7936,5298,10747,4910614.71
+BSS-033,Brake & Safety Systems,Universal,Active,7933,5533,10448,3922113.190000001
+CSS-013,Chassis & Structural,EV,Active,7916,5356,10184,6069936.48
+BSS-011,Brake & Safety Systems,Universal,Active,7886,5426,10692,7441165.4799999995
+BSS-017,Brake & Safety Systems,Universal,Active,7790,5489,10523,5405280.329999999
+HYD-005,Hydraulic Systems,Universal,Active,7776,5262,10594,3479162.52
+BSS-029,Brake & Safety Systems,Universal,Active,7769,5438,9891,3619790.2400000007
+BSS-071,Brake & Safety Systems,EV,Active,7764,5196,10088,6065976.69
+PMP-007,Precision Machined Parts,Universal,Active,7678,5183,10473,6732402.100000001
+THM-007,Thermal Management,Universal,Active,7573,5039,10421,6561675.109999999
+BSS-023,Brake & Safety Systems,Universal,Active,7528,5255,9716,5097351.66
+THM-030,Thermal Management,Universal,Active,7493,5096,10202,11319315.44
+BSS-055,Brake & Safety Systems,Universal,Active,7462,4938,10149,3386521.1900000004
+BSS-056,Brake & Safety Systems,Universal,Active,7428,5142,10138,4796111.04
+THM-071,Thermal Management,Universal,Active,7365,5063,10046,5363549.36
+BSS-028,Brake & Safety Systems,Universal,Active,7335,4861,9999,1743559.2100000002
+BSS-075,Brake & Safety Systems,Universal,Active,7326,5114,9687,5204589.19
+BSS-032,Brake & Safety Systems,Universal,Active,7247,4847,9913,1868316.28
+BSS-051,Brake & Safety Systems,Universal,Active,7241,5188,9743,3307472.4200000004
+BSS-065,Brake & Safety Systems,Universal,Active,7235,5137,9589,3466996.9099999997
+BSS-036,Brake & Safety Systems,Universal,Active,7150,4955,9783,2328883.6400000006
+PMP-071,Precision Machined Parts,EV,Active,7136,4779,9262,7519327.740000001
+BSS-074,Brake & Safety Systems,Universal,Active,7113,4734,9774,4335823.819999999
+BSS-005,Brake & Safety Systems,Universal,Active,7111,4711,9789,3739047.23
+BSS-045,Brake & Safety Systems,Universal,Active,7074,4892,9381,2699080.4800000004
+BSS-066,Brake & Safety Systems,Universal,Active,7035,5005,9133,6230322.21
+THM-020,Thermal Management,Universal,Active,7024,4764,9745,7774240.149999999
+BSS-013,Brake & Safety Systems,Universal,Active,6953,4864,9174,3215440.7500000005
+BSS-040,Brake & Safety Systems,Universal,Active,6946,4582,9673,2469929.1799999997
+PTC-034,Powertrain Components,Universal,Active,6855,4668,9420,8210680.470000001
+BSS-009,Brake & Safety Systems,Universal,Active,6851,4555,9357,2888771.8699999996
+PMP-036,Precision Machined Parts,Universal,Active,6820,4689,9191,5348915.42
+PMP-066,Precision Machined Parts,Universal,Active,6768,4530,9324,5050265.38
+BSS-060,Brake & Safety Systems,Universal,Active,6765,4587,9195,2444123.3000000003
+BSS-027,Brake & Safety Systems,Universal,Active,6761,4867,8830,5339999.44
+BSS-020,Brake & Safety Systems,Universal,Active,6741,4464,9318,3712484.9800000004
+CSS-047,Chassis & Structural,ICE,Active,6740,4469,9441,4928069.220000001
+PMP-083,Precision Machined Parts,Universal,Active,6730,4518,9057,2458350.0
+BSS-002,Brake & Safety Systems,Universal,Active,6728,4443,9469,1447948.3100000003
+BSS-016,Brake & Safety Systems,Universal,Active,6725,4407,9398,1631392.2300000002
+BSS-082,Brake & Safety Systems,Universal,Active,6703,4773,10009,2953719.95
+CSS-043,Chassis & Structural,Universal,Active,6687,4607,8936,5993771.01
+THM-031,Thermal Management,Universal,Active,6683,4317,9265,3311859.48
+PMP-058,Precision Machined Parts,Universal,Active,6645,4577,9242,11862929.8
+BSS-025,Brake & Safety Systems,Universal,Active,6622,4280,9242,3161108.56
+THM-068,Thermal Management,Universal,Active,6615,4417,9208,8217560.340000001
+BSS-019,Brake & Safety Systems,Universal,Active,6596,4472,8993,2215205.2399999998
+BSS-035,Brake & Safety Systems,Universal,Active,6551,4452,8915,6237978.229999999
+THM-075,Thermal Management,Universal,Active,6547,4285,9021,5177765.6400000015
+THM-079,Thermal Management,EV,Active,6539,4249,8754,5031230.269999999
+PMP-025,Precision Machined Parts,Universal,Active,6521,4399,8901,5978743.050000002
+PTC-018,Powertrain Components,Universal,Active,6490,4224,9090,7502350.89
+PTC-082,Powertrain Components,Universal,Active,6478,4397,9086,9997997.269999998
+THM-072,Thermal Management,Universal,Active,6468,4469,8362,6523069.13
+BSS-057,Brake & Safety Systems,Universal,Active,6462,4406,8751,4790868.78
+BSS-079,Brake & Safety Systems,Universal,Active,6447,4285,8956,4439618.610000001
+THM-024,Thermal Management,Universal,Active,6440,4542,8654,7860820.119999999
+THM-076,Thermal Management,Universal,Active,6426,4276,8934,7398905.24
+PMP-070,Precision Machined Parts,EV,Active,6404,4205,8201,6724750.37
+PMP-010,Precision Machined Parts,ICE,Active,6403,4288,9054,2478772.57
+BSS-001,Brake & Safety Systems,Universal,Active,6389,4129,9003,5319149.45
+THM-048,Thermal Management,Universal,Active,6381,4355,8773,2700788.43
+CSS-017,Chassis & Structural,Universal,Active,6370,4096,8808,5372701.6
+BSS-026,Brake & Safety Systems,Universal,Active,6352,4081,8796,4847197.87
+PMP-028,Precision Machined Parts,Universal,Active,6332,4367,8578,10136456.3
+CSS-071,Chassis & Structural,EV,Active,6282,3952,8703,4421392.97
+BSS-081,Brake & Safety Systems,Universal,Active,6262,4054,8788,2050446.28
+BSS-048,Brake & Safety Systems,Universal,Active,6255,4267,8700,4663653.989999999
+CSS-068,Chassis & Structural,Universal,Active,6173,4118,8364,6073492.72
+PMP-016,Precision Machined Parts,Universal,Active,6167,4022,8710,4817022.460000001
+THM-013,Thermal Management,Universal,Active,6155,4057,8575,5156806.46
+THM-018,Thermal Management,Universal,Active,6135,4303,8367,3903985.16
+CSS-026,Chassis & Structural,Universal,Active,6129,4270,8422,3690584.000000001
+PMP-074,Precision Machined Parts,Universal,Active,6128,4182,7842,3314471.3899999997
+BSS-063,Brake & Safety Systems,Universal,Active,6118,4151,8023,5259487.94
+THM-050,Thermal Management,Universal,Active,6110,4334,8156,7151393.920000001
+THM-043,Thermal Management,ICE,Active,6102,4072,8462,9078194.38
+THM-055,Thermal Management,Universal,Active,6086,4066,8621,8476420.15
+PMP-052,Precision Machined Parts,ICE,Active,6080,4007,8563,6376055.850000001
+PMP-062,Precision Machined Parts,Universal,Active,6065,3977,8542,7213488.53
+HYD-046,Hydraulic Systems,Universal,Active,6033,3997,8547,10818147.020000001
+PMP-075,Precision Machined Parts,Universal,Active,6009,3921,8539,3052659.87
+PTC-016,Powertrain Components,Universal,Active,6005,4001,8450,2903882.5
+CSS-012,Chassis & Structural,EV,Active,6000,3769,8505,4229073.72
+PTC-055,Powertrain Components,Universal,Active,5979,4111,8147,4312698.640000001
+CSS-042,Chassis & Structural,Universal,Active,5972,3817,8386,4875863.76
+THM-019,Thermal Management,Universal,Active,5967,4153,8192,5547535.609999999
+HYD-006,Hydraulic Systems,Universal,Active,5964,3900,8466,4014935.3899999997
+PMP-085,Precision Machined Parts,Universal,Active,5964,3898,8441,3947806.4
+THM-032,Thermal Management,Universal,Active,5961,4278,8151,5218346.590000001
+CSS-063,Chassis & Structural,Universal,Active,5959,3847,8454,5150273.92
+THM-067,Thermal Management,Universal,Active,5946,3988,8239,5395665.600000001
+CSS-010,Chassis & Structural,EV,Active,5891,3667,8389,6320406.89
+BSS-068,Brake & Safety Systems,EV,Active,5891,3763,8187,1702213.62
+PMP-027,Precision Machined Parts,Universal,Active,5843,3865,8107,4483652.630000001
+BSS-047,Brake & Safety Systems,Universal,Active,5838,3850,8023,3903727.57
+BSS-080,Brake & Safety Systems,Universal,Active,5826,3954,8064,5121061.830000001
+PMP-043,Precision Machined Parts,ICE,Active,5802,3715,8269,5914498.630000001
+BSS-015,Brake & Safety Systems,Universal,Active,5781,3962,7673,4401396.03
+BSS-053,Brake & Safety Systems,Universal,Active,5780,3833,8041,6625588.170000001
+THM-073,Thermal Management,Universal,Active,5773,3845,7937,3047972.5399999996
+CSS-086,Chassis & Structural,Universal,Active,5737,3618,8261,4301756.31
+THM-051,Thermal Management,Universal,Active,5726,3758,8136,7807808.9399999995
+THM-078,Thermal Management,EV,Active,5718,3825,7700,3581238.3199999994
+THM-036,Thermal Management,ICE,Active,5701,3716,8145,4335175.44
+CSS-079,Chassis & Structural,Universal,Active,5699,3563,8215,1547722.5399999998
+PMP-063,Precision Machined Parts,Universal,Active,5680,3495,8113,6293233.000000001
+BSS-072,Brake & Safety Systems,Universal,Active,5665,3558,8183,1479168.0400000003
+CSS-080,Chassis & Structural,Universal,Active,5654,3754,7869,3626816.29
+PMP-081,Precision Machined Parts,Universal,Active,5654,3584,8063,5797365.73
+CSS-002,Chassis & Structural,Universal,Active,5646,3595,8092,2472183.93
+PTC-058,Powertrain Components,Universal,Active,5624,3561,7990,7655063.279999999
+BSS-076,Brake & Safety Systems,Universal,Active,5623,3621,8082,1815886.8900000001
+PMP-068,Precision Machined Parts,Universal,Active,5618,3816,7682,10119177.77
+THM-039,Thermal Management,ICE,Active,5614,3673,8043,2218247.74
+CSS-011,Chassis & Structural,EV,Active,5575,3574,7428,3042126.08
+BSS-070,Brake & Safety Systems,EV,Active,5575,3653,7479,3749818.09
+PMP-061,Precision Machined Parts,Universal,Active,5563,3517,8053,3936175.7199999997
+CSS-015,Chassis & Structural,Universal,Active,5558,3588,7967,3586710.54
+HYD-012,Hydraulic Systems,Universal,Active,5541,3559,8001,5634879.149999999
+BSS-038,Brake & Safety Systems,Universal,Active,5526,3618,7753,4357460.98
+THM-047,Thermal Management,ICE,Active,5497,3705,7620,8300387.830000001
+CSS-076,Chassis & Structural,Universal,Active,5461,3536,7849,2507527.5300000003
+CSS-040,Chassis & Structural,Universal,Active,5450,3378,7892,2484960.5700000003
+THM-046,Thermal Management,ICE,Active,5434,3436,7832,5673908.35
+CSS-075,Chassis & Structural,Universal,Active,5413,3724,7421,3069619.74
+CSS-062,Chassis & Structural,Universal,Active,5387,3404,7975,3337183.2800000003
+CSS-060,Chassis & Structural,Universal,Active,5381,3667,7300,2625626.4300000006
+PMP-077,Precision Machined Parts,Universal,Active,5368,3508,7533,6481542.319999999
+THM-070,Thermal Management,Universal,Active,5365,3575,7526,3889603.62
+CSS-065,Chassis & Structural,Universal,Active,5353,3527,7485,3117278.9600000004
+THM-057,Thermal Management,EV,Active,5329,3568,7029,3407464.0700000003
+ELA-004,Electrical Assemblies,Universal,Active,5319,3292,7799,4247434.5
+CSS-050,Chassis & Structural,Universal,Active,5315,3258,7736,2703764.75
+PMP-038,Precision Machined Parts,EV,Active,5312,3456,7109,3978937.55
+PMP-082,Precision Machined Parts,Universal,Active,5309,3287,7655,6340876.71
+CSS-052,Chassis & Structural,Universal,Active,5294,3343,7720,3273862.5
+THM-077,Thermal Management,Universal,Active,5273,3366,7712,7040440.32
+PMP-087,Precision Machined Parts,Universal,Active,5269,3401,7361,6112597.409999999
+CSS-003,Chassis & Structural,Universal,Active,5260,3488,7569,4037100.93
+CSS-008,Chassis & Structural,EV,Active,5234,3142,7547,3111703.55
+PTC-086,Powertrain Components,Universal,Active,5226,3481,7260,8607303.229999999
+PMP-011,Precision Machined Parts,ICE,Active,5225,3333,7592,2915563.37
+THM-058,Thermal Management,EV,Active,5209,3397,7006,3103067.58
+BSS-041,Brake & Safety Systems,Universal,Active,5205,3449,7127,2787566.3300000005
+PMP-006,Precision Machined Parts,EV,Active,5195,3074,7409,4704288.83
+THM-027,Thermal Management,Universal,Active,5188,3385,7417,3202681.6799999997
+BSS-043,Brake & Safety Systems,Universal,Active,5184,3524,6996,4764390.38
+CSS-074,Chassis & Structural,Universal,Active,5182,3148,7543,1448615.16
+THM-034,Thermal Management,Universal,Active,5175,3450,7239,7959232.49
+CSS-027,Chassis & Structural,Universal,Active,5160,3462,7292,2254986.0400000005
+ELA-010,Electrical Assemblies,Universal,Active,5156,3215,7590,7784166.899999999
+BSS-077,Brake & Safety Systems,Universal,Active,5150,3249,7608,2029088.26
+CSS-056,Chassis & Structural,Universal,Active,5140,3287,7227,2480652.54
+BSS-006,Brake & Safety Systems,Universal,Active,5137,3236,7446,4502086.38
+HYD-007,Hydraulic Systems,Universal,Active,5137,3401,7491,4497059.46
+BSS-046,Brake & Safety Systems,Universal,Active,5118,3489,6887,2008996.05
+PMP-069,Precision Machined Parts,EV,Active,5103,3130,7227,2681778.0100000002
+PMP-023,Precision Machined Parts,ICE,Active,5088,3071,7379,7051408.720000001
+HYD-016,Hydraulic Systems,Universal,Active,5084,3418,7499,5707507.28
+PTC-061,Powertrain Components,Universal,Active,5084,3389,6984,6853529.63
+PMP-035,Precision Machined Parts,Universal,Active,5081,3159,7407,4073748.3000000003
+PTC-027,Powertrain Components,EV,Active,5065,3247,6624,10505154.87
+THM-028,Thermal Management,Universal,Active,5054,3340,7173,3715019.77
+CSS-028,Chassis & Structural,Universal,Active,5046,3377,7085,4083630.52
+BSS-050,Brake & Safety Systems,Universal,Active,5040,3275,6872,2304026.35
+PMP-048,Precision Machined Parts,ICE,Active,5026,3121,7390,5759454.62
+BSS-024,Brake & Safety Systems,Universal,Active,5024,3379,6878,1406527.26
+CSS-030,Chassis & Structural,Universal,Active,5015,3285,7030,2579825.979999999
+PMP-014,Precision Machined Parts,EV,Active,5012,2991,7434,1509357.05
+CSS-023,Chassis & Structural,Universal,Active,4971,3133,6982,2280109.2199999993
+CSS-087,Chassis & Structural,Universal,Active,4969,3337,6868,4178038.88
+HYD-051,Hydraulic Systems,Universal,Active,4951,3036,7211,6764847.669999999
+BSS-018,Brake & Safety Systems,Universal,Active,4947,3258,6872,1556549.0899999999
+PTC-080,Powertrain Components,Universal,Active,4944,3103,7316,4761424.03
+HYD-064,Hydraulic Systems,Universal,Active,4943,3194,7185,6977989.95
+THM-033,Thermal Management,Universal,Active,4939,2970,7342,4413177.83
+PTC-072,Powertrain Components,EV,Active,4930,3030,7034,7632326.519999999
+THM-062,Thermal Management,EV,Active,4915,3165,6513,5193926.649999999
+CSS-078,Chassis & Structural,Universal,Active,4913,3026,7250,4426550.239999999
+CSS-014,Chassis & Structural,EV,Active,4912,3211,6598,6132972.249999999
+PTC-057,Powertrain Components,Universal,Active,4904,3009,7210,6482298.16
+HYD-039,Hydraulic Systems,Universal,Active,4899,2966,7220,7681531.35
+THM-017,Thermal Management,Universal,Active,4895,2929,7255,3085241.51
+CSS-035,Chassis & Structural,Universal,Active,4894,2909,7253,1545823.06
+HYD-083,Hydraulic Systems,Universal,Active,4887,3032,7152,5567349.95
+HYD-042,Hydraulic Systems,Universal,Active,4883,2911,7212,5374980.46
+CSS-032,Chassis & Structural,Universal,Active,4872,3149,6977,1256168.61
+HYD-068,Hydraulic Systems,Universal,Active,4850,3242,6791,4115938.0
+THM-037,Thermal Management,ICE,Active,4834,2958,7156,4768426.25
+PTC-053,Powertrain Components,Universal,Active,4828,3104,6883,5579498.310000001
+PMP-059,Precision Machined Parts,Universal,Active,4803,2948,7022,2454394.0300000003
+ELA-027,Electrical Assemblies,EV,Active,4786,2944,6557,11354136.339999998
+PMP-079,Precision Machined Parts,Universal,Active,4778,3203,6780,1768550.0899999999
+CSS-067,Chassis & Structural,Universal,Active,4775,3060,6767,4356367.53
+THM-065,Thermal Management,Universal,Active,4772,3330,6522,2033848.3800000001
+PMP-060,Precision Machined Parts,Universal,Active,4772,3293,6556,2779175.79
+CSS-059,Chassis & Structural,Universal,Active,4771,2889,6683,1710090.2200000004
+HYD-018,Hydraulic Systems,Universal,Active,4762,2915,7128,4264068.02
+ELA-069,Electrical Assemblies,EV,Active,4747,3008,6367,13003970.309999999
+THM-056,Thermal Management,Universal,Active,4734,2989,6827,5642822.32
+THM-025,Thermal Management,Universal,Active,4732,2890,6993,4752800.34
+HYD-070,Hydraulic Systems,Universal,Active,4730,2780,6993,5579781.58
+BSS-067,Brake & Safety Systems,Universal,Active,4728,3303,6512,3875892.1099999994
+HYD-074,Hydraulic Systems,Universal,Active,4727,3016,6716,5587433.25
+HYD-063,Hydraulic Systems,Universal,Active,4726,3005,6676,4080344.43
+PMP-057,Precision Machined Parts,Universal,Active,4725,2724,6971,5421984.67
+THM-035,Thermal Management,ICE,Active,4717,2884,7135,2493201.9
+PMP-026,Precision Machined Parts,Universal,Active,4710,2770,6985,2081493.59
+PMP-047,Precision Machined Parts,ICE,Active,4696,2729,6904,5051284.420000001
+PTC-023,Powertrain Components,ICE,Active,4675,3042,6954,5462886.359999999
+PTC-062,Powertrain Components,Universal,Active,4672,2968,6630,6696282.290000001
+HYD-032,Hydraulic Systems,Universal,Active,4667,2726,6970,4104978.85
+BSS-012,Brake & Safety Systems,Universal,Active,4660,2743,6540,1767720.9599999997
+BSS-073,Brake & Safety Systems,Universal,Active,4637,3213,6808,3691196.0399999996
+HYD-088,Hydraulic Systems,Universal,Active,4633,3028,6540,6457324.8
+HYD-062,Hydraulic Systems,Universal,Active,4631,2765,6855,4623679.76
+PTC-046,Powertrain Components,Universal,Active,4629,2967,6593,3434781.359999999
+PTC-012,Powertrain Components,Universal,Active,4617,2781,6864,3638613.1500000004
+CSS-085,Chassis & Structural,Universal,Active,4613,2800,7290,2169472.97
+THM-038,Thermal Management,ICE,Active,4611,2920,6681,7127327.309999998
+CSS-038,Chassis & Structural,Universal,Active,4602,2894,6664,4029592.4200000004
+PTC-039,Powertrain Components,Universal,Active,4594,2992,6420,4702405.829999999
+PTC-033,Powertrain Components,Universal,Active,4594,2736,6915,3560183.15
+PTC-050,Powertrain Components,Universal,Active,4594,3092,6347,10027240.919999998
+HYD-066,Hydraulic Systems,Universal,Active,4587,2672,6835,2491536.97
+PTC-048,Powertrain Components,Universal,Active,4580,2955,6606,6104002.910000001
+THM-040,Thermal Management,ICE,Active,4576,2868,6573,2689579.9499999997
+THM-042,Thermal Management,ICE,Active,4575,2642,6782,4693201.2700000005
+BSS-014,Brake & Safety Systems,Universal,Active,4574,2911,6303,2207260.32
+HYD-011,Hydraulic Systems,Universal,Active,4563,2711,6952,2984132.52
+THM-041,Thermal Management,ICE,Active,4557,2952,6603,4082308.28
+THM-022,Thermal Management,ICE,Active,4552,2974,6563,3979213.4000000004
+PMP-040,Precision Machined Parts,ICE,Active,4532,2573,6766,1568262.41
+CSS-057,Chassis & Structural,Universal,Active,4527,2634,6808,2935268.99
+CSS-051,Chassis & Structural,Universal,Active,4524,2834,6588,3844874.36
+CSS-021,Chassis & Structural,Universal,Active,4499,2908,6285,1341039.2400000002
+CSS-020,Chassis & Structural,Universal,Active,4495,2828,6508,3650021.150000001
+PMP-018,Precision Machined Parts,ICE,Active,4489,2734,6582,3564678.4300000006
+PMP-044,Precision Machined Parts,ICE,Active,4484,2750,6482,4837697.710000002
+ELA-026,Electrical Assemblies,EV,Active,4484,2541,6722,7888989.28
+HYD-081,Hydraulic Systems,Universal,Active,4478,2907,6721,2381227.35
+CSS-039,Chassis & Structural,Universal,Active,4476,2797,6416,1407962.0000000002
+HYD-022,Hydraulic Systems,Universal,Active,4453,2567,6714,2774357.9899999998
+ELA-072,Electrical Assemblies,EV,Active,4453,2650,6284,9141239.230000002
+ELA-028,Electrical Assemblies,EV,Active,4443,2624,6833,5659868.790000001
+PTC-020,Powertrain Components,Universal,Active,4438,2667,6555,8881604.04
+PMP-065,Precision Machined Parts,Universal,Active,4427,2875,6200,3069294.34
+PMP-053,Precision Machined Parts,ICE,Active,4426,3020,6441,5296712.91
+THM-001,Thermal Management,ICE,EOL Announced,4414,2951,6506,2408460.98
+CSS-082,Chassis & Structural,Universal,Active,4407,2935,6146,3158775.8999999994
+PMP-084,Precision Machined Parts,Universal,Active,4407,2915,6142,2081495.0999999999
+PMP-056,Precision Machined Parts,Universal,Active,4369,2960,6056,3137563.79
+PTC-049,Powertrain Components,Universal,Active,4364,2904,6034,6188939.19
+ELA-062,Electrical Assemblies,Universal,Active,4357,2742,6334,5206080.02
+BSS-039,Brake & Safety Systems,Universal,Active,4340,2632,6443,4635928.83
+HYD-082,Hydraulic Systems,Universal,Active,4334,2754,6269,3170092.3299999996
+ELA-033,Electrical Assemblies,Universal,Active,4332,2849,5912,5269004.76
+CSS-016,Chassis & Structural,Universal,Active,4330,2626,6220,2390272.6999999997
+PTC-071,Powertrain Components,EV,Active,4326,2605,6243,6794548.709999999
+HYD-053,Hydraulic Systems,Universal,Active,4324,2648,6501,2929487.19
+PTC-031,Powertrain Components,Universal,Active,4321,2522,6578,10151275.66
+HYD-017,Hydraulic Systems,Universal,Active,4311,2531,6503,4258013.39
+BSS-030,Brake & Safety Systems,Universal,Active,4296,2814,6015,1961453.9400000002
+THM-054,Thermal Management,Universal,Active,4295,2630,6315,4045429.64
+THM-003,Thermal Management,Universal,Active,4295,2416,6449,4637458.67
+PTC-040,Powertrain Components,Universal,Active,4288,2651,6256,8206419.210000001
+CSS-029,Chassis & Structural,Universal,Active,4279,2736,6261,1552886.1700000002
+PTC-073,Powertrain Components,EV,Active,4266,2710,5968,9838281.870000001
+PMP-037,Precision Machined Parts,Universal,Active,4252,2607,6194,6166615.93
+BSS-049,Brake & Safety Systems,Universal,Active,4246,2750,6066,1232414.2599999998
+HYD-067,Hydraulic Systems,Universal,Active,4243,2407,6422,3324735.44
+PMP-032,Precision Machined Parts,Universal,Active,4228,2669,6212,1657925.2
+BSS-078,Brake & Safety Systems,Universal,Active,4221,2596,6230,2214892.41
+HYD-055,Hydraulic Systems,Universal,Active,4211,2574,6206,6068799.3
+PTC-059,Powertrain Components,Universal,Active,4211,2639,6169,2124017.92
+CSS-077,Chassis & Structural,Universal,Active,4191,2467,6324,2951723.56
+PTC-037,Powertrain Components,Universal,Active,4180,2621,5810,3724476.98
+PTC-079,Powertrain Components,Universal,Active,4180,2752,5909,4684306.4399999995
+ELA-005,Electrical Assemblies,EV,Active,4166,2402,6287,5554639.98
+BSS-054,Brake & Safety Systems,Universal,Active,4165,2699,5864,1204765.9699999997
+CSS-053,Chassis & Structural,Universal,Active,4153,2662,5882,3297670.3200000003
+THM-023,Thermal Management,Universal,Active,4143,2750,5838,1605994.26
+PTC-081,Powertrain Components,Universal,Active,4143,2437,6096,7688701.659999999
+CSS-004,Chassis & Structural,Universal,Active,4137,2432,6261,4672083.77
+CSS-066,Chassis & Structural,Universal,Active,4132,2752,5726,2276943.8600000003
+PTC-019,Powertrain Components,Universal,Active,4132,2395,6308,6115105.170000002
+ELA-006,Electrical Assemblies,Universal,Active,4103,2376,6274,7639965.81
+ELA-075,Electrical Assemblies,ICE,Active,4088,2679,5999,4566013.2700000005
+PMP-045,Precision Machined Parts,ICE,Active,4088,2663,6029,1498056.8
+PMP-030,Precision Machined Parts,Universal,Active,4085,2702,5757,3117046.7800000003
+PMP-002,Precision Machined Parts,ICE,Active,4083,2282,6286,5152789.090000001
+PMP-073,Precision Machined Parts,EV,Active,4082,2649,5679,7129463.920000001
+CSS-046,Chassis & Structural,ICE,Active,4072,2469,6067,2163228.4000000004
+PMP-013,Precision Machined Parts,Universal,Active,4054,2194,6254,5283942.2
+PTC-003,Powertrain Components,Universal,Active,4044,2436,7013,3655578.2399999998
+CSS-005,Chassis & Structural,Universal,Active,4042,2283,6226,4954452.529999999
+PMP-054,Precision Machined Parts,Universal,Active,4041,2664,5642,1625046.4300000004
+PTC-030,Powertrain Components,Universal,Active,4040,2552,5974,6130538.42
+HYD-077,Hydraulic Systems,Universal,Active,4026,2281,6131,3057485.6
+CSS-022,Chassis & Structural,Universal,Active,4025,2357,5922,1658151.9300000002
+PTC-056,Powertrain Components,Universal,Active,4016,2457,5961,3801564.95
+BSS-022,Brake & Safety Systems,Universal,Active,4015,2375,5968,1613921.87
+PTC-047,Powertrain Components,Universal,Active,3997,2586,5659,3884355.6300000013
+PMP-086,Precision Machined Parts,Universal,Active,3992,2649,5644,3968890.6300000004
+PMP-034,Precision Machined Parts,Universal,Active,3988,2635,5654,3036215.0399999996
+PMP-024,Precision Machined Parts,Universal,Active,3969,2526,5630,1477906.3099999998
+BSS-044,Brake & Safety Systems,Universal,Active,3968,2844,5543,1086683.12
+CSS-031,Chassis & Structural,Universal,Active,3954,2403,5807,2891041.28
+PMP-039,Precision Machined Parts,EV,Active,3947,2499,5397,5034303.7
+ELA-030,Electrical Assemblies,EV,Active,3946,2353,5828,10777634.39
+HYD-072,Hydraulic Systems,Universal,Active,3937,2516,5588,3482685.869999999
+PMP-008,Precision Machined Parts,Universal,Active,3935,2207,6058,4591534.07
+THM-044,Thermal Management,ICE,Active,3931,2440,5592,2407020.8699999996
+HYD-069,Hydraulic Systems,Universal,Active,3925,2140,6091,4348566.39
+HYD-054,Hydraulic Systems,Universal,Active,3915,2302,5778,3941954.45
+HYD-080,Hydraulic Systems,Universal,Active,3910,2249,5904,6376517.709999999
+PTC-036,Powertrain Components,Universal,Active,3902,2533,5570,6134813.14
+ELA-066,Electrical Assemblies,EV,Active,3894,2218,6076,6249703.6
+THM-002,Thermal Management,ICE,Active,3890,2062,6086,3522427.9100000006
+PTC-085,Powertrain Components,Universal,Active,3890,2189,5726,3651266.8099999996
+HYD-043,Hydraulic Systems,Universal,Active,3883,2304,5791,2160702.84
+HYD-003,Hydraulic Systems,Universal,Active,3864,2183,5924,5519958.239999999
+THM-080,Thermal Management,EV,Active,3859,2349,5391,4032918.43
+ELA-040,Electrical Assemblies,Universal,Active,3859,2142,6184,3505113.56
+PMP-050,Precision Machined Parts,ICE,Active,3853,2214,5919,2654551.58
+CSS-048,Chassis & Structural,ICE,Active,3839,2090,5953,4512107.16
+ELA-073,Electrical Assemblies,EV,Active,3835,2101,5989,11006592.77
+HYD-035,Hydraulic Systems,Universal,Active,3820,2053,5909,5578234.869999999
+CSS-037,Chassis & Structural,Universal,Active,3809,2465,5446,2296214.99
+CSS-034,Chassis & Structural,Universal,Active,3795,2252,5773,4091156.7100000004
+PTC-002,Powertrain Components,Universal,Active,3789,2221,6540,3702118.66
+ELA-035,Electrical Assemblies,Universal,Active,3788,2008,5815,3147995.3299999996
+CSS-064,Chassis & Structural,Universal,Active,3782,2257,5683,1283383.62
+ELA-070,Electrical Assemblies,EV,Active,3776,2138,5936,4013099.0
+PTC-042,Powertrain Components,ICE,Active,3771,2301,5596,3960702.8499999996
+THM-053,Thermal Management,Universal,Active,3771,2403,5375,3182538.8999999994
+PTC-007,Powertrain Components,ICE,Active,3764,2075,6136,4538865.329999999
+THM-060,Thermal Management,EV,Active,3762,2485,5157,4245513.54
+PMP-080,Precision Machined Parts,Universal,Active,3762,2359,5453,2644474.05
+ELA-071,Electrical Assemblies,EV,Active,3745,2116,5689,4264991.640000001
+HYD-008,Hydraulic Systems,Universal,Active,3733,2020,5905,6235949.199999999
+ELA-016,Electrical Assemblies,EV,Active,3731,2387,5355,5064886.679999999
+ELA-067,Electrical Assemblies,EV,Active,3729,1957,5900,6378775.73
+CSS-058,Chassis & Structural,Universal,Active,3729,2557,5321,3285615.109999999
+HYD-057,Hydraulic Systems,Universal,Active,3722,2374,5334,2390221.27
+HYD-029,Hydraulic Systems,Universal,Active,3716,2200,5801,3581394.24
+CSS-055,Chassis & Structural,Universal,Active,3711,2108,5529,1938567.66
+BSS-021,Brake & Safety Systems,Universal,Active,3710,2281,5422,1147361.4000000001
+THM-021,Thermal Management,ICE,Active,3691,2418,5306,1649208.02
+THM-063,Thermal Management,EV,Active,3689,1998,5503,3700917.6299999994
+THM-069,Thermal Management,Universal,Active,3687,2257,5401,1937163.6599999997
+CSS-041,Chassis & Structural,Universal,Active,3678,2298,5249,2015349.24
+PTC-008,Powertrain Components,Universal,Active,3677,1972,5860,4057271.9499999997
+HYD-058,Hydraulic Systems,Universal,Active,3675,1958,5805,3072022.4
+ELA-029,Electrical Assemblies,EV,Active,3650,1943,5731,9397645.85
+ELA-086,Electrical Assemblies,Universal,Active,3636,1844,5727,7226776.7299999995
+THM-014,Thermal Management,Universal,Active,3635,2238,5314,2634950.5
+HYD-061,Hydraulic Systems,Universal,Active,3624,2054,6260,1780159.41
+ELA-002,Electrical Assemblies,Universal,Active,3620,2071,5695,9731409.919999998
+ELA-042,Electrical Assemblies,Universal,Active,3615,2218,5418,7858031.63
+ELA-054,Electrical Assemblies,Universal,Active,3614,2162,5475,7250107.680000001
+PTC-069,Powertrain Components,EV,Active,3598,2062,5368,3453231.6500000004
+CSS-019,Chassis & Structural,Universal,Active,3589,1999,5469,2723516.66
+ELA-015,Electrical Assemblies,EV,Active,3579,2009,5488,5233457.820000001
+HYD-026,Hydraulic Systems,Universal,Active,3564,1950,5666,3637169.78
+PMP-055,Precision Machined Parts,Universal,Active,3555,2286,5179,2175865.4
+ELA-032,Electrical Assemblies,Universal,Active,3554,2254,5082,3439106.9
+CSS-081,Chassis & Structural,Universal,Active,3554,2141,5102,2134854.9899999998
+PTC-074,Powertrain Components,ICE,Active,3550,1803,5641,1906080.06
+THM-052,Thermal Management,Universal,Active,3536,2185,5143,1423519.2999999998
+BSS-010,Brake & Safety Systems,Universal,Active,3533,1822,5553,1868884.21
+HYD-030,Hydraulic Systems,Universal,Active,3513,2101,5345,4605717.160000001
+PMP-041,Precision Machined Parts,ICE,Active,3498,2066,5257,1464635.1099999999
+ELA-037,Electrical Assemblies,Universal,Active,3495,1788,5564,4157253.9299999997
+BSS-034,Brake & Safety Systems,Universal,Active,3485,2271,5471,2353838.19
+CSS-073,Chassis & Structural,EV,Active,3480,2136,4967,4191717.4100000006
+THM-045,Thermal Management,ICE,Active,3479,2140,5212,3423750.2600000002
+PTC-075,Powertrain Components,ICE,Active,3462,1890,5565,3753370.71
+HYD-041,Hydraulic Systems,Universal,Active,3461,1912,5272,2458222.2399999998
+HYD-047,Hydraulic Systems,Universal,Active,3460,1748,5552,1774089.7299999997
+PMP-064,Precision Machined Parts,Universal,Active,3456,1993,5263,1518544.22
+PTC-052,Powertrain Components,Universal,Active,3451,1881,5380,2849894.21
+HYD-049,Hydraulic Systems,Universal,Active,3447,1895,5337,3849433.6299999994
+CSS-084,Chassis & Structural,Universal,Active,3445,2121,5010,1018067.8300000001
+HYD-089,Hydraulic Systems,Universal,Active,3436,1766,5506,5593121.419999999
+PMP-067,Precision Machined Parts,Universal,Active,3425,2073,5042,2598721.7499999995
+ELA-060,Electrical Assemblies,Universal,Active,3421,1928,5250,8566373.67
+PTC-024,Powertrain Components,Universal,Active,3413,1848,5480,5636778.630000001
+CSS-009,Chassis & Structural,Universal,Active,3408,1765,5425,3904717.14
+PTC-087,Powertrain Components,Universal,Active,3403,1857,5235,6966301.680000001
+PTC-060,Powertrain Components,Universal,Active,3399,1924,5214,3114767.8899999997
+HYD-087,Hydraulic Systems,Universal,Active,3397,1979,5418,3549021.5599999996
+ELA-080,Electrical Assemblies,Universal,Active,3390,1945,5159,5980312.84
+PTC-004,Powertrain Components,Universal,Active,3382,1789,5382,5320763.34
+PTC-064,Powertrain Components,ICE,Active,3376,2202,4963,2019142.25
+HYD-040,Hydraulic Systems,Universal,Active,3369,2105,4903,1682204.76
+HYD-038,Hydraulic Systems,Universal,Active,3357,1906,5118,1910949.84
+ELA-087,Electrical Assemblies,Universal,Active,3350,1723,5383,8785285.93
+PMP-049,Precision Machined Parts,ICE,Active,3342,2015,4920,1457591.25
+ELA-017,Electrical Assemblies,EV,Active,3325,1607,5395,7318282.470000001
+CSS-045,Chassis & Structural,ICE,Active,3324,1783,5760,1435498.74
+HYD-079,Hydraulic Systems,Universal,Active,3324,2104,4875,4847512.159999999
+ELA-052,Electrical Assemblies,Universal,Active,3316,1973,5098,3723311.7399999998
+HYD-065,Hydraulic Systems,Universal,Active,3290,1853,5048,5304329.51
+CSS-054,Chassis & Structural,Universal,Active,3289,2013,4805,1363634.4900000002
+THM-016,Thermal Management,Universal,Active,3288,2043,4859,5260715.149999999
+CSS-036,Chassis & Structural,Universal,Active,3281,1917,4722,1437035.05
+PTC-063,Powertrain Components,Universal,Active,3280,1766,5135,5465971.079999999
+PTC-035,Powertrain Components,Universal,Active,3266,1984,4830,1656325.4000000001
+PMP-078,Precision Machined Parts,Universal,Active,3258,1969,4807,3645871.22
+ELA-051,Electrical Assemblies,Universal,Active,3257,1618,5336,3624146.6999999997
+BSS-064,Brake & Safety Systems,Universal,Active,3245,1918,4838,1229409.7499999998
+CSS-025,Chassis & Structural,Universal,Active,3243,1974,4830,1024917.63
+HYD-023,Hydraulic Systems,Universal,Active,3234,1959,4742,3207545.21
+PTC-051,Powertrain Components,Universal,Active,3225,1926,4747,2100351.9699999997
+PTC-044,Powertrain Components,ICE,Active,3224,1771,4990,3929095.2800000003
+PTC-043,Powertrain Components,ICE,Active,3213,1726,4984,2494281.7600000002
+CSS-044,Chassis & Structural,ICE,Active,3196,1578,5142,1022219.84
+ELA-019,Electrical Assemblies,Universal,Active,3188,1985,4704,4625977.61
+ELA-025,Electrical Assemblies,EV,Active,3188,1674,5235,3788528.55
+CSS-069,Chassis & Structural,EV,Active,3187,1805,4808,1570409.0099999998
+ELA-050,Electrical Assemblies,ICE,Active,3179,1736,4963,5629488.300000001
+ELA-039,Electrical Assemblies,Universal,Active,3164,1856,4692,7183770.45
+PTC-083,Powertrain Components,Universal,Active,3156,1867,4736,2544847.1399999997
+PTC-032,Powertrain Components,ICE,Active,3153,1463,5194,4225361.7
+PTC-028,Powertrain Components,Universal,Active,3151,1674,5001,7234633.100000001
+ELA-057,Electrical Assemblies,Universal,Active,3148,1956,4595,4334120.68
+ELA-034,Electrical Assemblies,Universal,Active,3137,1579,5094,9640905.07
+THM-029,Thermal Management,Universal,Active,3128,1884,4671,2392480.84
+HYD-036,Hydraulic Systems,Universal,Active,3126,1864,4552,1746045.6600000004
+ELA-041,Electrical Assemblies,Universal,Active,3104,1656,4829,4326288.34
+BSS-037,Brake & Safety Systems,Universal,Active,3100,1763,4674,1841960.7
+THM-011,Thermal Management,EV,Active,3089,1490,4941,1709806.73
+CSS-061,Chassis & Structural,Universal,Active,3086,1894,4574,1846598.1600000001
+HYD-045,Hydraulic Systems,Universal,Active,3070,1795,4576,3596004.23
+PMP-051,Precision Machined Parts,ICE,Active,3062,1721,4771,3158903.3200000003
+ELA-031,Electrical Assemblies,Universal,Active,3058,1611,4798,2850237.1599999997
+PTC-070,Powertrain Components,EV,Active,3048,1646,4886,2977824.5799999996
+ELA-024,Electrical Assemblies,ICE,Active,3046,1500,5012,5957606.78
+PTC-077,Powertrain Components,ICE,Active,3038,1769,4550,4757041.939999999
+HYD-075,Hydraulic Systems,Universal,Active,2994,1635,4823,4689836.000000001
+ELA-023,Electrical Assemblies,ICE,Active,2988,1368,4880,3550976.16
+PMP-029,Precision Machined Parts,Universal,Active,2978,1681,4513,1538723.5
+HYD-076,Hydraulic Systems,Universal,Active,2972,1456,4988,2196144.5200000005
+HYD-086,Hydraulic Systems,Universal,Active,2972,1462,4759,2082086.2899999993
+HYD-052,Hydraulic Systems,Universal,Active,2949,1554,4742,1684532.0600000003
+PTC-014,Powertrain Components,Universal,Active,2947,1353,4929,4574071.550000001
+CSS-018,Chassis & Structural,Universal,Active,2938,1648,4412,1528111.4800000007
+HYD-050,Hydraulic Systems,Universal,Active,2937,1688,4581,3276846.74
+HYD-002,Hydraulic Systems,Universal,Active,2922,1470,4884,4974689.0200000005
+ELA-056,Electrical Assemblies,Universal,Active,2922,1711,4467,2896945.19
+HYD-060,Hydraulic Systems,Universal,Active,2920,1595,4637,4471080.569999999
+ELA-082,Electrical Assemblies,Universal,Active,2905,1350,4907,6200801.46
+PMP-033,Precision Machined Parts,Universal,Active,2902,1645,4383,1815938.32
+HYD-037,Hydraulic Systems,Universal,Active,2900,1589,4618,2165677.9400000004
+ELA-011,Electrical Assemblies,Universal,Active,2886,1453,4794,5055944.64
+HYD-056,Hydraulic Systems,Universal,Active,2885,1659,4320,4955747.91
+PMP-046,Precision Machined Parts,ICE,Active,2860,1453,4545,2753832.1200000006
+BSS-042,Brake & Safety Systems,Universal,Active,2845,1715,4345,1743636.21
+PTC-067,Powertrain Components,ICE,Active,2842,1655,4239,3500943.0
+HYD-085,Hydraulic Systems,Universal,Active,2841,1636,4288,1556215.95
+HYD-059,Hydraulic Systems,Universal,Active,2793,1459,4423,2506903.76
+THM-066,Thermal Management,Universal,Active,2784,1570,4282,1726475.8300000003
+ELA-036,Electrical Assemblies,Universal,Active,2783,1461,4467,4414690.890000001
+ELA-079,Electrical Assemblies,Universal,Active,2781,1369,4515,1731209.4200000004
+ELA-044,Electrical Assemblies,ICE,Active,2778,1301,4824,2967874.1599999997
+PTC-066,Powertrain Components,ICE,Active,2769,1403,4520,4110626.0200000005
+PTC-084,Powertrain Components,Universal,Active,2755,1509,4273,3030906.71
+PTC-068,Powertrain Components,ICE,Active,2754,1245,4472,5005918.9
+HYD-044,Hydraulic Systems,Universal,Active,2747,1472,4490,2420789.32
+ELA-064,Electrical Assemblies,Universal,Active,2744,1387,4497,7355642.769999999
+CSS-049,Chassis & Structural,Universal,Active,2741,1606,4163,864139.5799999998
+HYD-028,Hydraulic Systems,Universal,Active,2733,1645,4215,1745784.72
+PTC-045,Powertrain Components,ICE,Active,2719,1510,4126,4036269.92
+HYD-033,Hydraulic Systems,Universal,Active,2711,1577,4105,2564448.17
+CSS-024,Chassis & Structural,Universal,Active,2705,1461,4189,2713233.5100000007
+PTC-065,Powertrain Components,ICE,Active,2701,1374,4369,2416102.7
+HYD-004,Hydraulic Systems,Universal,Active,2688,1121,4662,2401212.78
+PTC-078,Powertrain Components,ICE,Active,2677,1575,4102,5566453.06
+PTC-076,Powertrain Components,ICE,Active,2673,1475,4138,3339920.6
+ELA-043,Electrical Assemblies,ICE,Active,2670,1387,4041,2112326.44
+BSS-052,Brake & Safety Systems,Universal,Active,2665,1446,4235,1927620.08
+HYD-027,Hydraulic Systems,Universal,Active,2660,1230,4327,4427868.04
+HYD-048,Hydraulic Systems,Universal,Active,2658,1516,4111,1993560.92
+ELA-007,Electrical Assemblies,EV,Active,2648,1045,4659,6071309.89
+ELA-058,Electrical Assemblies,Universal,Active,2647,1393,4337,4111994.37
+ELA-053,Electrical Assemblies,Universal,Active,2624,1309,3996,4015773.3400000003
+PTC-054,Powertrain Components,Universal,Active,2623,1472,4045,6624065.4799999995
+PMP-042,Precision Machined Parts,ICE,Active,2612,1483,4052,1790786.7399999998
+PTC-038,Powertrain Components,Universal,Active,2591,1375,4712,5145428.3999999985
+HYD-078,Hydraulic Systems,Universal,Active,2588,1391,4267,2388693.5900000003
+HYD-024,Hydraulic Systems,Universal,Active,2582,1169,4186,4718072.1
+ELA-081,Electrical Assemblies,Universal,Active,2580,1211,4246,5578229.799999999
+HYD-031,Hydraulic Systems,Universal,Active,2562,1165,4266,1710892.6900000002
+HYD-073,Hydraulic Systems,Universal,Active,2541,1415,3963,2050107.5699999996
+PMP-021,Precision Machined Parts,ICE,Active,2534,1138,4269,1354669.8100000003
+HYD-019,Hydraulic Systems,Universal,Active,2515,1057,4358,5135689.7700000005
+PTC-013,Powertrain Components,ICE,Active,2496,1161,4439,2577279.58
+HYD-025,Hydraulic Systems,Universal,Active,2487,1281,4116,1371910.1500000001
+THM-004,Thermal Management,Universal,Active,2485,1039,4414,4472486.880000001
+PTC-009,Powertrain Components,ICE,Active,2467,964,4388,4130023.41
+ELA-018,Electrical Assemblies,Universal,Active,2443,1278,3833,3117404.51
+PMP-003,Precision Machined Parts,ICE,EOL Announced,2443,1548,3807,3197117.48
+PMP-001,Precision Machined Parts,Universal,Active,2442,944,4320,9656359.329999998
+PMP-076,Precision Machined Parts,Universal,Active,2442,1505,4155,1671203.9400000004
+ELA-055,Electrical Assemblies,Universal,Active,2436,1301,4300,6202898.51
+ELA-038,Electrical Assemblies,Universal,Active,2418,1300,3854,3564880.1399999997
+ELA-045,Electrical Assemblies,ICE,Active,2403,954,4274,3618987.77
+HYD-021,Hydraulic Systems,Universal,Active,2402,1255,3818,2285539.0699999994
+ELA-046,Electrical Assemblies,ICE,Active,2400,1150,3978,5819580.46
+THM-015,Thermal Management,Universal,Active,2386,1540,4046,2770125.52
+HYD-034,Hydraulic Systems,Universal,Active,2364,1265,3745,2686084.49
+ELA-083,Electrical Assemblies,Universal,Active,2359,1265,3726,1682111.2599999998
+ELA-009,Electrical Assemblies,ICE,Active,2351,1001,4122,2494086.6799999997
+HYD-013,Hydraulic Systems,Universal,Active,2351,907,4172,3539710.46
+ELA-085,Electrical Assemblies,Universal,Active,2343,990,3923,3769357.260000001
+ELA-020,Electrical Assemblies,Universal,Active,2308,1076,3932,4481273.51
+PTC-015,Powertrain Components,ICE,Active,2302,923,4226,4539654.130000002
+HYD-071,Hydraulic Systems,Universal,Active,2297,1145,3688,1479587.79
+CSS-083,Chassis & Structural,Universal,Active,2250,1210,3671,2037695.2199999997
+ELA-021,Electrical Assemblies,Universal,Active,2239,1227,3607,6981922.87
+ELA-061,Electrical Assemblies,Universal,Active,2226,934,3836,1742936.7400000002
+ELA-074,Electrical Assemblies,EV,Active,2172,926,3841,6486253.86
+ELA-047,Electrical Assemblies,ICE,Active,2161,1049,3527,1454780.2899999998
+HYD-084,Hydraulic Systems,Universal,Active,2113,1059,3455,3120429.0500000003
+ELA-059,Electrical Assemblies,Universal,Active,2083,1014,3416,4316360.529999999
+ELA-022,Electrical Assemblies,ICE,Active,2054,1012,3377,1895379.1700000002
+HYD-009,Hydraulic Systems,Universal,Active,2014,664,3792,3619085.04
+ELA-065,Electrical Assemblies,EV,Active,1952,937,3323,1742519.6199999999
+PMP-022,Precision Machined Parts,ICE,Active,1914,1003,3582,1405781.2000000002
+ELA-001,Electrical Assemblies,ICE,Active,1914,493,3782,4301227.14
+ELA-077,Electrical Assemblies,ICE,Active,1864,760,3213,2399261.2399999998
+PTC-005,Powertrain Components,ICE,EOL Announced,1832,1264,2823,4497696.7700000005
+ELA-063,Electrical Assemblies,Universal,Active,1750,798,3006,2619447.79
+PMP-019,Precision Machined Parts,EV,Active,1739,762,2861,2819065.3
+ELA-068,Electrical Assemblies,EV,Active,1707,647,2933,4797283.98
+ELA-084,Electrical Assemblies,Universal,Active,1695,591,3409,2333911.86
+ELA-048,Electrical Assemblies,ICE,Active,1549,518,2750,2225216.59
+ELA-076,Electrical Assemblies,ICE,Active,1524,570,2813,1778457.13
+PTC-001,Powertrain Components,ICE,Active,1516,299,3263,10743786.930000002
+ELA-078,Electrical Assemblies,ICE,Active,1487,443,2698,3914767.7799999993
+HYD-014,Hydraulic Systems,Universal,Active,1419,198,3188,2527242.38
+HYD-001,Hydraulic Systems,Universal,Active,1374,298,2960,8415194.18
+ELA-049,Electrical Assemblies,ICE,Active,1365,477,2587,1996601.13
+PTC-041,Powertrain Components,ICE,Active,1363,361,2570,582434.55
+PTC-010,Powertrain Components,Universal,Active,1333,187,3007,3070506.67
+PMP-020,Precision Machined Parts,EV,Planned Launch,1300,324,2254,1755532.7200000002
+ELA-012,Electrical Assemblies,Universal,Active,1128,68,2744,3043630.93
+PTC-029,Powertrain Components,EV,Planned Launch,1077,295,1927,2727419.7300000004
+THM-012,Thermal Management,Universal,Planned Launch,567,109,1107,320946.29

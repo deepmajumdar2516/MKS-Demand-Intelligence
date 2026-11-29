@@ -1,0 +1,69 @@
+dataset,file_name,table_rows,exact_duplicate_rows,column,dtype,non_null_count,null_count,null_pct,unique_count,whitespace_issues,sample_values
+train,train.csv,248248,2946,Record_ID,str,248248,0,0.0,244566,0,CEL-0112726 | CEL-0088383 | CEL-0181333
+train,train.csv,248248,2946,Date,str,248248,0,0.0,667,0,2019-01 | 2019-01 | 2019-01
+train,train.csv,248248,2946,Year,int64,248248,0,0.0,8,0,2019 | 2019 | 2019
+train,train.csv,248248,2946,Month,int64,248248,0,0.0,12,0,1 | 1 | 1
+train,train.csv,248248,2946,Product_Family,str,246996,1252,0.5043,7,0,Hydraulic Systems | Electrical Assemblies | Powertrain Components
+train,train.csv,248248,2946,Business_Unit,str,248248,0,0.0,5,0,Fluid Control Group | Electronics & Controls | Power & Drive Systems
+train,train.csv,248248,2946,SKU_ID,str,248248,0,0.0,2659,749,HYD-018 | ELA-046 | PTC-009
+train,train.csv,248248,2946,SKU_Description,str,247252,996,0.4012,598,0,Heavy-Duty 70 mm Pressure Control Valve | Industrial 100 mm Alternator Regulator | Industrial 100 mm Transmission Gear Assembly
+train,train.csv,248248,2946,Customer_Name,str,248248,0,0.0,220,0,Vantara Auto | Nexon Motor Group | Solaris Automotive
+train,train.csv,248248,2946,Sales_Channel,str,248248,0,0.0,17,161,Tier-1 Distributor | Tier-1 Distributor | Direct OEM
+train,train.csv,248248,2946,Region,str,247296,952,0.3835,29,1315,Latin America | North America | Europe
+train,train.csv,248248,2946,Units_Sold,str,244886,3362,1.3543,907,0,10 | 58 | 41
+train,train.csv,248248,2946,Unit_Price_USD,float64,248248,0,0.0,5633,0,645.66 | 1731.56 | 1247.81
+train,train.csv,248248,2946,Revenue_USD,float64,247865,383,0.1543,154737,0,6456.6 | 100430.48 | 51160.21
+train,train.csv,248248,2946,Load_Timestamp,str,248248,0,0.0,239221,0,2019-02-01 01:00:54 | 2019-02-01 01:01:22 | 2019-02-01 01:01:51
+test,test.csv,58219,0,Date,str,58219,0,0.0,19,0,2026-11 | 2026-12 | 2027-01
+test,test.csv,58219,0,Year,int64,58219,0,0.0,3,0,2026 | 2026 | 2027
+test,test.csv,58219,0,Month,int64,58219,0,0.0,12,0,11 | 12 | 1
+test,test.csv,58219,0,Product_Family,str,58219,0,0.0,7,0,Brake & Safety Systems | Brake & Safety Systems | Brake & Safety Systems
+test,test.csv,58219,0,Business_Unit,str,58219,0,0.0,5,0,Safety & Compliance | Safety & Compliance | Safety & Compliance
+test,test.csv,58219,0,SKU_ID,str,58219,0,0.0,595,0,BSS-001 | BSS-001 | BSS-001
+test,test.csv,58219,0,SKU_Description,str,58219,0,0.0,595,0,Industrial 100 mm Disc Brake Caliper Assembly | Industrial 100 mm Disc Brake Caliper Assembly | Industrial 100 mm Disc Brake Caliper Assembly
+test,test.csv,58219,0,Customer_Name,str,58219,0,0.0,12,0,Solaris Automotive | Solaris Automotive | Solaris Automotive
+test,test.csv,58219,0,Sales_Channel,str,58219,0,0.0,4,0,Tier-1 Distributor | Tier-1 Distributor | Tier-1 Distributor
+test,test.csv,58219,0,Region,str,58219,0,0.0,6,0,North America | North America | North America
+sku_master,sku_master.csv,601,0,SKU_ID,str,601,0,0.0,601,0,BSS-001 | BSS-002 | BSS-003
+sku_master,sku_master.csv,601,0,Product_Family,str,601,0,0.0,7,0,Brake & Safety Systems | Brake & Safety Systems | Brake & Safety Systems
+sku_master,sku_master.csv,601,0,Business_Unit,str,601,0,0.0,5,0,Safety & Compliance | Safety & Compliance | Safety & Compliance
+sku_master,sku_master.csv,601,0,SKU_Description,str,601,0,0.0,601,0,Industrial 100 mm Disc Brake Caliper Assembly | Compact 12 mm ABS Actuator Module | Standard 25 mm Brake Pad Set
+sku_master,sku_master.csv,601,0,Size_Class,str,601,0,0.0,5,0,Industrial 100 | Compact 12 | Standard 25
+sku_master,sku_master.csv,601,0,Powertrain_Application,str,601,0,0.0,3,0,Universal | Universal | Universal
+sku_master,sku_master.csv,601,0,Launch_Date,str,601,0,0.0,183,0,2018-05 | 2017-01 | 2014-03
+sku_master,sku_master.csv,601,0,EOL_Date,str,9,592,98.5025,9,0,2023-06 | 2024-09 | 2027-08
+sku_master,sku_master.csv,601,0,Replaces_SKU,str,9,592,98.5025,9,0,ELA-014 | HYD-020 | PMP-017
+sku_master,sku_master.csv,601,0,Lifecycle_Status,str,601,0,0.0,4,0,Active | Active | Active
+macro_indicators,macro_indicators.csv,114,0,Date,str,114,0,0.0,113,0,2019-01 | 2019-02 | 2019-03
+macro_indicators,macro_indicators.csv,114,0,Year,int64,114,0,0.0,10,0,2019 | 2019 | 2019
+macro_indicators,macro_indicators.csv,114,0,Month,int64,114,0,0.0,12,0,1 | 2 | 3
+macro_indicators,macro_indicators.csv,114,0,ISM_Manufacturing_PMI,float64,114,0,0.0,79,0,54.0 | 52.9 | 52.7
+macro_indicators,macro_indicators.csv,114,0,Auto_Production_YoY_Pct,float64,114,0,0.0,80,0,-0.015 | -0.023 | -0.032
+macro_indicators,macro_indicators.csv,114,0,Vehicle_Inventory_Days,float64,113,1,0.8772,95,0,68.0 | 67.9 | 69.4
+macro_indicators,macro_indicators.csv,114,0,Raw_Material_Cost_Index,float64,114,0,0.0,100,0,91.7 | 93.1 | 95.0
+macro_indicators,macro_indicators.csv,114,0,New_Vehicle_Orders_Index,float64,113,1,0.8772,81,0,98.0 | 96.8 | 94.7
+macro_indicators,macro_indicators.csv,114,0,Industrial_Util_Rate_Pct,float64,113,1,0.8772,62,0,79.5 | 79.4 | 79.0
+macro_indicators,macro_indicators.csv,114,0,Fuel_Price_Index,float64,113,1,0.8772,102,0,82.0 | 83.0 | 83.6
+macro_indicators,macro_indicators.csv,114,0,EV_Adoption_Index,float64,113,1,0.8772,96,0,40.0 | 40.3 | 40.8
+events_calendar,events_calendar.csv,68,0,Event_ID,str,68,0,0.0,68,0,EV-001 | EV-002 | EV-003
+events_calendar,events_calendar.csv,68,0,Start_Date,str,68,0,0.0,61,0,2019-01 | 2019-02-05 | 2019-05-06
+events_calendar,events_calendar.csv,68,0,End_Date,str,67,1,1.4706,62,0,2019-01 | 2019-02-14 | 2019-06-04
+events_calendar,events_calendar.csv,68,0,Scope_Type,str,68,0,0.0,5,0,Global | Region | Region
+events_calendar,events_calendar.csv,68,0,Scope_Value,str,68,0,0.0,12,0,All | Asia Pacific | Middle East & Africa
+events_calendar,events_calendar.csv,68,0,Event_Type,str,68,0,0.0,11,0,Price Change | Holiday | Holiday
+events_calendar,events_calendar.csv,68,0,Description,str,68,0,0.0,26,0,Annual list-price increase of about 2.0% effective 1 January | Lunar New Year holiday period | Ramadan
+inventory_stockouts,inventory_stockouts.csv,5830,0,Date,str,5830,0,0.0,94,0,2019-01 | 2019-01 | 2019-01
+inventory_stockouts,inventory_stockouts.csv,5830,0,SKU_ID,str,5830,0,0.0,520,0,BSS-053 | BSS-083 | CSS-036
+inventory_stockouts,inventory_stockouts.csv,5830,0,Region,str,5830,0,0.0,6,0,Latin America | India | Europe
+inventory_stockouts,inventory_stockouts.csv,5830,0,Requested_Units,int64,5830,0,0.0,257,0,43 | 72 | 105
+inventory_stockouts,inventory_stockouts.csv,5830,0,Carried_In_Units,int64,5830,0,0.0,43,0,0 | 0 | 0
+inventory_stockouts,inventory_stockouts.csv,5830,0,Shipped_Units,int64,5830,0,0.0,183,0,14 | 37 | 53
+inventory_stockouts,inventory_stockouts.csv,5830,0,Backordered_Units,int64,5830,0,0.0,68,0,11 | 14 | 20
+inventory_stockouts,inventory_stockouts.csv,5830,0,Lost_Units,int64,5830,0,0.0,125,0,18 | 21 | 32
+inventory_stockouts,inventory_stockouts.csv,5830,0,Fill_Rate_Pct,float64,5830,0,0.0,823,0,33.5 | 51.8 | 50.7
+inventory_stockouts,inventory_stockouts.csv,5830,0,Stockout_Days,int64,5830,0,0.0,25,0,20 | 14 | 15
+inventory_stockouts,inventory_stockouts.csv,5830,0,Reason,str,5830,0,0.0,5,0,Logistics delay | Logistics delay | Tooling breakdown
+sample_submission,sample_submission.csv,5,0,Date,str,5,0,0.0,5,0,2026-11 | 2026-12 | 2027-01
+sample_submission,sample_submission.csv,5,0,SKU_ID,str,5,0,0.0,1,0,BSS-001 | BSS-001 | BSS-001
+sample_submission,sample_submission.csv,5,0,Region,str,5,0,0.0,1,0,North America | North America | North America
+sample_submission,sample_submission.csv,5,0,Units_Sold_Forecast,int64,5,0,0.0,1,0,50 | 50 | 50

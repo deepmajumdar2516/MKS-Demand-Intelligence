@@ -1,0 +1,40 @@
+issue_category,occurrences,datasets
+Genuine Demand Spike (Reconciled),397,unconstrained_demand
+Structural Demand Break,109,unconstrained_demand
+Real Event Spike (Supply Constraint),41,unconstrained_demand
+Real Event Spike (Price Change),31,unconstrained_demand
+Ordering-Cycle Change,30,unconstrained_demand
+Account Change: Customer Switch,23,unconstrained_demand
+Real Event Spike (Corporate),14,unconstrained_demand
+Real Event Spike (Disruption),8,unconstrained_demand
+Calendar Event (Disruption),5,events_calendar
+Real Event Spike (Holiday),5,unconstrained_demand
+Missing Indicator Value,5,macro_indicators
+Calendar Event (Customer Event),3,events_calendar
+Real Event Spike (Price Change;Holiday),3,unconstrained_demand
+Missing Region Recovered,2,train
+Calendar Event (System),2,events_calendar
+Master Data vs Transactions,2,"sku_master, train"
+Currency/Price Scale Error (Cents vs USD),1,train
+Calendar Event (Market Entry),1,events_calendar
+Calendar Event (Supply Constraint),1,events_calendar
+Duplicate Record_ID,1,train
+Duplicate Date,1,macro_indicators
+Date Typo (2062->2026),1,train
+Decimal Shift Error,1,macro_indicators
+Non-Numeric Zero String,1,train
+Negative Quantity Sign Flip,1,train
+Missing Units Zero-Order,1,train
+Missing Units Recovered,1,train
+Missing Unit Price on Positive Sales,1,train
+Missing Train Row Recovered via Stockouts,1,inventory_stockouts
+Incomplete Stockout Coverage (EV-019 Semiconductor Shortage),1,inventory_stockouts
+Minor Invoice Variance Preserved,1,train
+Real Event Spike (Holiday;Disruption),1,unconstrained_demand
+Revenue Scale Error (10x),1,train
+Stockout Unconstrained Demand Correction,1,inventory_stockouts
+Unit Quantity Scale Error (10x/100x),1,train
+Unit-of-Measure Error (Packs of 10),1,train
+Unit/Scale Error,1,macro_indicators
+Unresolved Missing Target (ERP Migration),1,train
+Year/Month Mismatch,1,train
